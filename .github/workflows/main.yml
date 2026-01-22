@@ -7,17 +7,16 @@ on:
     branches: [ "main" ]
 
 jobs:
-  build:
-
-    runs-on: ubuntu-latest
-
+  make_job:
+    runs-on: windows-latest
     steps:
-    - uses: actions/checkout@v4
-    - name: configure
-      run: ./configure
-    - name: make
-      run: make
-    - name: make check
-      run: make check
-    - name: make distcheck
-      run: make distcheck
+    - uses: actions/checkout@v4  
+    - name: Run check
+      run: make all
+    - name: List
+      run: ls
+    - name: Upload EXE
+      uses: actions/upload-artifact@v4
+      with:
+        name: my-exe
+        path: D:/a/Hello_Action_Make/Hello_Action_Make/main.exe
