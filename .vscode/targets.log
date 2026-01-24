@@ -6,7 +6,7 @@ make.exe all --print-data-base --no-builtin-variables --no-builtin-rules --quest
 # This is free software: you are free to change and redistribute it.
 # There is NO WARRANTY, to the extent permitted by law.
 
-# Make data base, printed on Sat Jan 24 09:46:20 2026
+# Make data base, printed on Sat Jan 24 09:55:55 2026
 
 # Variables
 
@@ -16,7 +16,8 @@ FPS_BROWSER_APP_PROFILE_STRING = Internet Explorer
 SYSTEMDRIVE = C:
 # environment
 LC_ALL = C
-# environment
+# environme 
+nt
 USERPROFILE = C:\Users\Sara
 # environment
 VBOX_MSI_INSTALL_PATH = C:\Program Files\Oracle\VirtualBox\
@@ -35,7 +36,8 @@ SYSTEMROOT = C:\WINDOWS
 # environment
 PROCESSOR_LEVEL = 25
 # environment
-PSMODULEPATH = C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+PSMODULEPATH = C:\Program Files\Window 
+sPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
 # default
 MAKE_COMMAND := make.exe
 # environment
@@ -43,7 +45,7 @@ GOPATH = C:\Users\Sara\go
 # automatic
 @D = $(patsubst %/,%,$(patsubst %\,%,$(dir $@)))
 # environment
-CHROME_CRASHPAD_PIPE_NAME = \\.\pipe\crashpad_16556_XLEIHPEEJKIYXJCZ
+CHROME_CRASHPAD_PIPE_NAME = \\.\pipe\crashpad_11888_OENXCLYDQSMSCZID
 # environment
 FPS_BROWSER_USER_PROFILE_STRING = Default
 # environment
@@ -53,7 +55,8 @@ VSCODE_HANDLES_UNCAUGHT_ERRORS = true
 # automatic
 %D = $(patsubst %/,%,$(patsubst %\,%,$(dir $%)))
 # environment
-VS110COMNTOOLS = C:\Program Files (x86)\Microsoft Visual Studio 11.0\Common7\Tools\
+VS110COMNTOOLS 
+ = C:\Program Files (x86)\Microsoft Visual Studio 11.0\Common7\Tools\
 # automatic
 ^D = $(patsubst %/,%,$(patsubst %\,%,$(dir $^)))
 # automatic
@@ -99,7 +102,7 @@ MAKEFILE_LIST := makefile
 # automatic
 @F = $(notdir $@)
 # environment
-VSCODE_PID = 16556
+VSCODE_PID = 11888
 # environment
 CMAKE_CXX_COMPILER = c:\msys64\mingw64\bin\
 # automatic
@@ -109,7 +112,8 @@ CMAKE_CXX_COMPILER = c:\msys64\mingw64\bin\
 # automatic
 <D = $(patsubst %/,%,$(patsubst %\,%,$(dir $<)))
 # environment
-VSCODE_NLS_CONFIG = {"userLocale":"en-us","osLocale":"de-de","resolvedLanguage":"en","defaultMessagesFile":"C:\\Program Files\\Microsoft VS Code\\resources\\app\\out\\nls.messages.json","locale":"en-us","availableLanguages":{}}
+VSCODE_NLS_CONFIG = {"userLocale":"en-us","osLocale":"de-de","resolvedLanguage":"e 
+n","defaultMessagesFile":"C:\\Program Files\\Microsoft VS Code\\resources\\app\\out\\nls.messages.json","locale":"en-us","availableLanguages":{}}
 # default
 MAKE_HOST := x86_64-w64-mingw32
 # environment
@@ -124,7 +128,8 @@ HOMEPATH = \Users\Sara
 MAKECMDGOALS := all
 # environment
 DRIVERDATA = C:\Windows\System32\Drivers\DriverData
-# environment
+# env 
+ironment
 COMSPEC = C:\WINDOWS\system32\cmd.exe
 # environment
 EFC_1940_1262719628 = 1
@@ -145,7 +150,8 @@ MAKEFILES :=
 # environment
 PROMPT = $P$G
 # environment
-CHOCOLATEYLASTPATHUPDATE = 134116967498968816
+CHOCOLATEYLASTPATHUPD 
+ATE = 134116967498968816
 # environment
 APPLICATION_INSIGHTS_NO_STATSBEAT = true
 # environment
@@ -169,7 +175,8 @@ GNUMAKEFLAGS :=
 # environment
 OS = Windows_NT
 # makefile
-.DEFAULT_GOAL := all
+. 
+DEFAULT_GOAL := all
 # environment
 PYTHONDONTWRITEBYTECODE = 1
 # default
@@ -190,7 +197,8 @@ PYTHONPATH = c:\Users\Sara\AppData\Local\Programs\Python\Python312\Scripts\
 APPDATA = C:\Users\Sara\AppData\Roaming
 # environment
 HOMEDRIVE = C:
-# environment
+# en 
+vironment
 PROCESSOR_ARCHITECTURE = AMD64
 # environment
 EFC_1940_2283032206 = 1
@@ -211,7 +219,8 @@ VSCODE_IPC_HOOK = \\.\pipe\e596e192-1.108.1-main-sock
 # automatic
 <F = $(notdir $<)
 # default
-SUFFIXES := 
+SUFFIXES  
+:= 
 # environment
 ALLUSERSPROFILE = C:\ProgramData
 # environment
@@ -225,9 +234,10 @@ EFC_1940_3789132940 = 1
 # environment
 VSCODE_ESM_ENTRYPOINT = vs/workbench/api/node/extensionHostProcess
 # environment
-PROCESSOR_IDENTIFIER = AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD
+PROCESSOR_IDENTIFIER = AMD64 Fam 
+ily 25 Model 117 Stepping 2, AuthenticAMD
 # variable set hash-table stats:
-# Load=108/1024=11%, Rehash=0, Collisions=12/133=9%
+# Load=108/1024=11%, Rehash=0, Collisions=12/136=9%
 
 # Pattern-specific Variable Values
 
@@ -235,9 +245,9 @@ PROCESSOR_IDENTIFIER = AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD
 
 # Directories
 
-# . (key e:/Repository/Git/Actions/HelloWorld_Makefile, mtime 1769243287): 12 files, no impossibilities.
+# . (key e:/Repository/Git/Actions/HelloWorld_Makefile, mtime 1769244527): 11 files, no impossibilities.
 
-# 12 files, no impossibilities in 1 directories.
+# 11 files, no impossibilities in 1 directories.
 
 # Implicit Rules
 
@@ -247,36 +257,34 @@ PROCESSOR_IDENTIFIER = AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD
 
 main.exe: main.o funktion1.o
 #  Implicit rule search has not been done.
-#  File is secondary (prerequisite of .SECONDARY).
-#  Last modified 2026-01-24 09:28:07
+#  File does not exist.
 #  File has been updated.
-#  Successfully updated.
+#  Needs to be updated (-q is set).
+# variable set hash-table stats:
+# Load=0/32=0%, Rehash=0, Collisions=0/3=0%
 #  recipe to execute (from 'makefile', line 6):
 	gcc -o main.exe main.o funktion1.o
 
 # Not a target:
 funktion1.c:
-#  Implicit rule search has been done.
-#  File is secondary (prerequisite of .SECONDARY).
-#  Last modified 2026-01-22 02:49:31
-#  File has been updated.
-#  Successfully updated.
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
 
 clean:
 #  Phony target (prerequisite of .PHONY).
 #  Implicit rule search has not been done.
 #  File does not exist.
-#  File has not been updated.
+#  File has not been upda 
+ted.
 #  recipe to execute (from 'makefile', line 15):
 	rm *.o
 	rm *.exe
 
 funktion1.o: funktion1.c
 #  Implicit rule search has not been done.
-#  File is secondary (prerequisite of .SECONDARY).
-#  Last modified 2026-01-24 09:28:07
-#  File has been updated.
-#  Successfully updated.
+#  Modification time never checked.
+#  File has not been updated.
 #  recipe to execute (from 'makefile', line 12):
 	gcc -c -g funktion1.c
 
@@ -289,35 +297,64 @@ funktion1.o: funktion1.c
 all: main.exe
 #  Phony target (prerequisite of .PHONY).
 #  Command line target.
-#  Implicit rule search has not been done.
+#  Implicit rule 
+ search has not been done.
 #  File does not exist.
 #  File has been updated.
-#  Successfully updated.
+#  Needs to be updated (-q is set).
+# variable set hash-table stats:
+# Load=0/32=0%, Rehash=0, Collisions=0/3=0%
 
 # Not a target:
 main.c:
 #  Implicit rule search has been done.
 #  File is secondary (prerequisite of .SECONDARY).
-#  Last modified 2026-01-24 09:27:17
+#  Last modified 2026-01-24 09:49:01
 #  File has been updated.
 #  Successfully updated.
 
 main.o: main.c
 #  Implicit rule search has not been done.
-#  File is secondary (prerequisite of .SECONDARY).
-#  Last modified 2026-01-24 09:28:07
+#  Implicit/static pattern stem: ''
+#  Last modified 2026-01 
+-24 09:28:07
 #  File has been updated.
-#  Successfully updated.
+#  Needs to be updated (-q is set).
+# automatic
+# @ := main.o
+# automatic
+# * := 
+# automatic
+# < := main.c
+# automatic
+# + := main.c
+# automatic
+# % := 
+# automatic
+# ^ := main.c
+# automatic
+# ? := main.c
+# automatic
+# | := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/11=9%
 #  recipe to execute (from 'makefile', line 9):
 	gcc -c -g main.c
 
 # Not a target:
 makefile:
 #  Implicit rule search has been done.
-#  File is secondary (prerequisite of .SECONDARY).
+#  File is secondary (prerequisite o 
+f .SECONDARY).
 #  Last modified 2026-01-22 02:49:31
 #  File has been updated.
 #  Successfully updated.
+
+# Not a target:
+.SUFFIXES:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
 
 .PHONY: clean all
 #  Implicit rule search has not been done.
@@ -325,12 +362,13 @@ makefile:
 #  File has not been updated.
 
 # files hash-table stats:
-# Load=11/1024=1%, Rehash=0, Collisions=0/33=0%
+# Load=11/1024=1%, Rehash=0, Collisions=0/34=0%
 # VPATH Search Paths
 
 # No 'vpath' search paths.
 
-# No general ('VPATH' variable) search path.
+# No general ('VPAT 
+H' variable) search path.
 
 # strcache buffers: 1 (0) / strings = 17 / storage = 130 B / avg = 7 B
 # current buf: size = 8162 B / used = 130 B / count = 17 / avg = 7 B
@@ -338,6 +376,6 @@ makefile:
 # strcache performance: lookups = 37 / hit rate = 54%
 # hash-table stats:
 # Load=17/8192=0%, Rehash=0, Collisions=0/37=0%
-# Finished Make data base on Sat Jan 24 09:46:20 2026
+# Finished Make data base on Sat Jan 24 09:55:55 2026
 
  

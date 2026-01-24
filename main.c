@@ -6,6 +6,7 @@ int main(int argc, char** argv)
 {
 	int i=0;
 
+	
 	i=funktion1();
 	printf("Main Example for Makefile: %d\n",i);
 	
