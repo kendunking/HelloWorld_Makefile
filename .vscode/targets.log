@@ -6,7 +6,7 @@ make.exe all --print-data-base --no-builtin-variables --no-builtin-rules --quest
 # This is free software: you are free to change and redistribute it.
 # There is NO WARRANTY, to the extent permitted by law.
 
-# Make data base, printed on Sat Jan 24 06:11:55 2026
+# Make data base, printed on Sat Jan 24 09:46:20 2026
 
 # Variables
 
@@ -35,8 +35,7 @@ SYSTEMROOT = C:\WINDOWS
 # environment
 PROCESSOR_LEVEL = 25
 # environment
-PSMODULEPATH = C:\Program Files\Window 
-sPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+PSMODULEPATH = C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
 # default
 MAKE_COMMAND := make.exe
 # environment
@@ -44,7 +43,7 @@ GOPATH = C:\Users\Sara\go
 # automatic
 @D = $(patsubst %/,%,$(patsubst %\,%,$(dir $@)))
 # environment
-CHROME_CRASHPAD_PIPE_NAME = \\.\pipe\crashpad_19100_SRRGINZAFQYJCWUK
+CHROME_CRASHPAD_PIPE_NAME = \\.\pipe\crashpad_16556_XLEIHPEEJKIYXJCZ
 # environment
 FPS_BROWSER_USER_PROFILE_STRING = Default
 # environment
@@ -100,7 +99,7 @@ MAKEFILE_LIST := makefile
 # automatic
 @F = $(notdir $@)
 # environment
-VSCODE_PID = 19100
+VSCODE_PID = 16556
 # environment
 CMAKE_CXX_COMPILER = c:\msys64\mingw64\bin\
 # automatic
@@ -125,8 +124,7 @@ HOMEPATH = \Users\Sara
 MAKECMDGOALS := all
 # environment
 DRIVERDATA = C:\Windows\System32\Drivers\DriverData
-# env 
-ironment
+# environment
 COMSPEC = C:\WINDOWS\system32\cmd.exe
 # environment
 EFC_1940_1262719628 = 1
@@ -147,8 +145,7 @@ MAKEFILES :=
 # environment
 PROMPT = $P$G
 # environment
-CHOCOLATEYLASTPATHUPD 
-ATE = 134116967498968816
+CHOCOLATEYLASTPATHUPDATE = 134116967498968816
 # environment
 APPLICATION_INSIGHTS_NO_STATSBEAT = true
 # environment
@@ -230,7 +227,7 @@ VSCODE_ESM_ENTRYPOINT = vs/workbench/api/node/extensionHostProcess
 # environment
 PROCESSOR_IDENTIFIER = AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD
 # variable set hash-table stats:
-# Load=108/1024=11%, Rehash=0, Collisions=12/136=9%
+# Load=108/1024=11%, Rehash=0, Collisions=12/133=9%
 
 # Pattern-specific Variable Values
 
@@ -238,9 +235,9 @@ PROCESSOR_IDENTIFIER = AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD
 
 # Directories
 
-# . (key e:/Repository/Git/Actions/HelloWorld_Makefile, mtime 1769047516): 9 files, no impossibilities.
+# . (key e:/Repository/Git/Actions/HelloWorld_Makefile, mtime 1769243287): 12 files, no impossibilities.
 
-# 9 files, no impossibilities in 1 directories.
+# 12 files, no impossibilities in 1 directories.
 
 # Implicit Rules
 
@@ -250,19 +247,20 @@ PROCESSOR_IDENTIFIER = AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD
 
 main.exe: main.o funktion1.o
 #  Implicit rule search has not been done.
-#  File does not exist.
+#  File is secondary (prerequisite of .SECONDARY).
+#  Last modified 2026-01-24 09:28:07
 #  File has been updated.
-#  Needs to be updated (-q is set).
-# variable set hash-table stats:
-# Load=0/32=0%, Rehash=0, Collisions=0/3=0%
+#  Successfully updated.
 #  recipe to execute (from 'makefile', line 6):
 	gcc -o main.exe main.o funktion1.o
 
 # Not a target:
 funktion1.c:
-#  Implicit rule search has not been done.
-#  Modification time never checked.
-#  File has not been updated.
+#  Implicit rule search has been done.
+#  File is secondary (prerequisite of .SECONDARY).
+#  Last modified 2026-01-22 02:49:31
+#  File has been updated.
+#  Successfully updated.
 
 clean:
 #  Phony target (prerequisite of .PHONY).
@@ -275,8 +273,10 @@ clean:
 
 funktion1.o: funktion1.c
 #  Implicit rule search has not been done.
-#  Modification time never checked.
-#  File has not been updated.
+#  File is secondary (prerequisite of .SECONDARY).
+#  Last modified 2026-01-24 09:28:07
+#  File has been updated.
+#  Successfully updated.
 #  recipe to execute (from 'makefile', line 12):
 	gcc -c -g funktion1.c
 
@@ -292,42 +292,22 @@ all: main.exe
 #  Implicit rule search has not been done.
 #  File does not exist.
 #  File has been updated.
-#  Needs to be updated (-q is set).
-# variable set hash-table stats:
-# Load=0/32=0%, Rehash=0, Collisions=0/3=0%
+#  Successfully updated.
 
 # Not a target:
 main.c:
 #  Implicit rule search has been done.
 #  File is secondary (prerequisite of .SECONDARY).
-#  Last modified 2026-01-22 02:49:31
+#  Last modified 2026-01-24 09:27:17
 #  File has been updated.
 #  Successfully updated.
 
 main.o: main.c
 #  Implicit rule search has not been done.
-#  Implicit/static pattern stem: ''
-#  File does not exist.
+#  File is secondary (prerequisite of .SECONDARY).
+#  Last modified 2026-01-24 09:28:07
 #  File has been updated.
-#  Needs to be updated (-q is set).
-# automatic
-# @ := main.o
-# automatic
-# * := 
-# automatic
-# < := main.c
-# automatic
-# + := main.c
-# automatic
-# % := 
-# automatic
-# ^ := main.c
-# automatic
-# ? := main.c
-# automatic
-# | := 
-# variable set hash-table stats:
-# Load=8/32=25%, Rehash=0, Collisions=1/11=9%
+#  Successfully updated.
 #  recipe to execute (from 'makefile', line 9):
 	gcc -c -g main.c
 
@@ -339,19 +319,13 @@ makefile:
 #  File has been updated.
 #  Successfully updated.
 
-# Not a target:
-.SUFFIXES:
-#  Implicit rule search has not been done.
-#  Modification time never checked.
-#  File has not been updated.
-
 .PHONY: clean all
 #  Implicit rule search has not been done.
 #  Modification time never checked.
 #  File has not been updated.
 
 # files hash-table stats:
-# Load=11/1024=1%, Rehash=0, Collisions=0/34=0%
+# Load=11/1024=1%, Rehash=0, Collisions=0/33=0%
 # VPATH Search Paths
 
 # No 'vpath' search paths.
@@ -361,9 +335,9 @@ makefile:
 # strcache buffers: 1 (0) / strings = 17 / storage = 130 B / avg = 7 B
 # current buf: size = 8162 B / used = 130 B / count = 17 / avg = 7 B
 
-# strcache performance: lookups = 35 / hit rate = 51%
+# strcache performance: lookups = 37 / hit rate = 54%
 # hash-table stats:
-# Load=17/8192=0%, Rehash=0, Collisions=0/35=0%
-# Finished Make data base on Sat Jan 24 06:11:55 2026
+# Load=17/8192=0%, Rehash=0, Collisions=0/37=0%
+# Finished Make data base on Sat Jan 24 09:46:20 2026
 
  
